@@ -1,0 +1,24 @@
+*{
+    margin: 4px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+.box{
+     width: 100px;
+       height: 100px;
+        background: rgb(163, 10, 150);
+         border-radius: 10px;
+         box-shadow: rgba(13, 0, 196, 0.56) 0px 22px 70px 4px;
+         padding: 40px;
+}
+.inline-box{
+    display: flex;
+    margin: 4px;
+    padding: 5px; 
+    justify-content: space-between;
+}
+.abc{
+   
+    color: rgb(3, 2, 2);
+    
+}
